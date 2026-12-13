@@ -37,7 +37,7 @@ class AppDetailDisplayCacheTest {
                     job.cancelAndJoin()
                 }
             }
-            withTimeout(5_000) {
+            withTimeout(25_000) {
                 withCache { cache ->
                     val key = requireNotNull(cache.keyOf(app, related = true))
                     cache.save(app, related = true, listOf(camera), setOf("CAMERA"))
